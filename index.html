@@ -13,16 +13,21 @@
     <title>Game of Thrones API</title>
   </head>
   <body class="bg-gray-800">
-    <h1 class="text-4xl text-white">Game Of Thrones API</h1>
+    <h1 class="text-4xl text-white text-center mb-6">Game Of Thrones API</h1>
     <!-- Contenedor Principal -->
     <main>
-      <h2>Houses</h2>
+      <h2 class="text-3xl text-center text-white">Houses</h2>
       <!-- Card de cada house -->
       <div
         id="houseContainer"
-        class="h-screen w-[1000px]"
+        class="w-[1000px] mx-auto mt-5 flex flex-wrap justify-center items-center gap-2"
       ></div>
-      <button id="btn-house">Obtener Houses</button>
+      <button
+        id="btn-house"
+        class="w-[300px] bg-amber-400 hover:bg-amber-500 text-gray-900 font-bold py-3 px-6 rounded-lg shadow-lg transition duration-200 ease-in-out mt-8 block mx-auto cursor-pointer"
+      >
+        Obtener Houses
+      </button>
     </main>
     <script src="./js/main.js"></script>
   </body>
